@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/icon-preview.png" width="128" alt="Lively Icon Tinter icon">
+  <img src="icon-preview.png" width="128" alt="Lively Icon Tinter icon">
 </p>
 
 # Lively Icon Tinter
