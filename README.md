@@ -297,10 +297,6 @@ build.bat              builds both programs (MinGW)
 assets/                images used by this README
 ```
 
-## License
-
-Not chosen yet - add a `LICENSE` file and update this section.
-
 ## Acknowledgements
 
 - [Lively Wallpaper](https://github.com/rocksdanister/lively) by rocksdanister.
