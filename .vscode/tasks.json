@@ -1,0 +1,18 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build all (MinGW)",
+      "type": "shell",
+      "command": "${workspaceFolder}\\build.bat",
+      "group": { "kind": "build", "isDefault": true },
+      "problemMatcher": ["$gcc"]
+    },
+    {
+      "label": "Build all - run as administrator",
+      "type": "shell",
+      "command": "${workspaceFolder}\\build.bat admin",
+      "problemMatcher": ["$gcc"]
+    }
+  ]
+}
